@@ -1,0 +1,6 @@
+allowBuilds:
+  workerd: true
+  sharp: true
+  better-sqlite3: true
+  esbuild: true
+  '@prisma/client': set this to true or false
